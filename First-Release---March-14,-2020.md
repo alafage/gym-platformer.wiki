@@ -43,7 +43,7 @@ def PlatformerEnv(gym.Env):
 
 ##### Reward
 
-This part will be updated in the next release according to the results provided 
+*Note: This part will be updated in the next release according to the results provided by reinforcement learning tests with a Deep Q-network.* 
 
 * End point reached: `+10`
 * Moving towards end point: `+1`
